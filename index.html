@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOZA · خطط مذاكرة جاهزة على موبايلك</title>
+<meta name="description" content="خطة أولى ثانوي 20 يوم، وأربع خطط بكالوريا 40 يوم، وملخص. بتفتح من موبايلك وبتشتغل من غير نت.">
+<meta property="og:title" content="MOZA · خطط مذاكرة جاهزة على موبايلك">
+<meta property="og:description" content="خطة أولى ثانوي 20 يوم، وأربع خطط بكالوريا 40 يوم. مسار البكالوريا 80 ج.م بدل 200 لحد 16 ديسمبر.">
+<meta property="og:image" content="https://moza-hub.github.io/offers/og.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#251f21; --ink2:#585254; --hair:#eae9ea; --sand:#f4efec; --paper:#fff;
+    --brand:#0b7a4f; --bright:#1ec98a; --mint:#3ee7a2; --deep:#050a08;
+    --disp:'Alexandria',system-ui,'Segoe UI',Tahoma,sans-serif;
+    --body:'IBM Plex Sans Arabic',system-ui,'Segoe UI',Tahoma,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:var(--body);background:var(--sand);color:var(--ink);line-height:1.6;font-size:16px}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+  .hero{background:radial-gradient(120% 80% at 80% -10%,#12865a 0%,rgba(18,134,90,0) 58%),radial-gradient(100% 60% at 6% 108%,#0a5c3d 0%,rgba(10,92,61,0) 62%),var(--deep);color:#f4efec;padding:34px 0 42px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{width:44px;height:44px;border-radius:50%;background:var(--bright);color:var(--deep);display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:20px}
+  .bname{font-family:var(--disp);font-weight:700;font-size:19px}
+  .year{margin-inline-start:auto;border:1px solid rgba(62,231,162,.4);background:rgba(30,201,138,.14);color:var(--mint);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;white-space:nowrap}
+  h1{font-family:var(--disp);font-weight:700;font-size:clamp(30px,7.4vw,54px);line-height:1.18;letter-spacing:-.02em;margin:28px 0 14px;color:#fff}
+  .lead{font-size:clamp(15px,4vw,19px);color:#cfd6d2;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-family:var(--disp);font-weight:700;font-size:17px;text-decoration:none;border:0;cursor:pointer}
+  .btn-primary{background:var(--bright);color:var(--deep)}
+  .btn-ghost{background:transparent;color:#f4efec;border:1px solid rgba(244,239,236,.35)}
+  .micro{margin-top:16px;font-size:13px;color:#93a79e}
+  section{padding:44px 0}
+  h2{font-family:var(--disp);font-weight:700;font-size:clamp(23px,5.6vw,34px);letter-spacing:-.02em;line-height:1.25}
+  .sub{color:var(--ink2);margin-top:8px;font-size:15px}
+  .card{background:var(--paper);border-radius:22px;padding:22px;margin-top:18px;border:1px solid var(--hair)}
+  .price{display:flex;align-items:baseline;gap:8px;margin-top:14px}
+  .big{font-family:var(--disp);font-weight:800;font-size:44px;color:var(--brand);line-height:1}
+  .unit{font-family:var(--disp);font-weight:700;color:var(--brand)}
+  .was{color:#9b9496;text-decoration:line-through;font-size:15px}
+  .once{color:var(--ink2);font-size:14px}
+  ul.feat{list-style:none;margin-top:18px;display:grid;gap:11px}
+  ul.feat li{display:flex;gap:10px;align-items:flex-start;font-size:15px;font-weight:500}
+  ul.feat li::before{content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--bright);color:var(--deep);display:grid;place-items:center;font-size:13px;font-weight:700;margin-top:2px}
+  .card .btn{width:100%;margin-top:20px}
+  .link{display:inline-block;margin-top:12px;color:var(--brand);font-weight:600;text-decoration:underline;text-underline-offset:3px;font-size:15px}
+  .offer{background:var(--deep);color:#f4efec;border-radius:20px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:18px}
+  .offer .tag{background:rgba(30,201,138,.16);border:1px solid rgba(62,231,162,.4);color:var(--mint);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:600}
+  .offer b{font-family:var(--disp);font-size:19px}
+  .offer span{color:#cfd6d2;font-size:14px}
+  .tracks{display:grid;gap:14px;margin-top:18px}
+  .track{background:var(--paper);border:1px solid var(--hair);border-radius:20px;padding:20px}
+  .track h3{font-family:var(--disp);font-weight:700;font-size:20px;line-height:1.3}
+  .track .subj{color:var(--ink2);font-size:14px;margin-top:8px}
+  .track .meta{display:flex;align-items:baseline;gap:10px;margin-top:14px;flex-wrap:wrap}
+  .track .big{font-size:32px}
+  .track .btn{width:100%;margin-top:16px;min-height:48px;font-size:16px}
+  .rows{background:var(--paper);border:1px solid var(--hair);border-radius:20px;margin-top:18px;overflow:hidden}
+  .row{display:flex;justify-content:space-between;gap:14px;padding:16px 20px;border-bottom:1px solid var(--hair);font-size:15px}
+  .row:last-child{border-bottom:0}
+  .row b{font-family:var(--disp);color:var(--brand);white-space:nowrap}
+  .steps{display:grid;gap:12px;margin-top:18px;counter-reset:s}
+  .step{background:var(--paper);border:1px solid var(--hair);border-radius:18px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+  .step .n{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:15px}
+  .step p{font-size:15px}
+  .step b{font-family:var(--disp)}
+  .final{background:radial-gradient(120% 90% at 78% -10%,#12865a 0%,rgba(18,134,90,0) 58%),var(--deep);color:#f4efec;border-radius:24px;padding:28px 22px;margin:8px 0 0}
+  .final h2{color:#fff}
+  .final p{color:#cfd6d2;margin-top:10px;font-size:15px}
+  .final .btn{width:100%;margin-top:20px}
+  footer{padding:30px 0 40px;color:var(--ink2);font-size:13px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+  footer a{color:var(--brand);font-weight:600}
+  @media (min-width:760px){
+    .hero{padding:44px 0 56px}
+    section{padding:56px 0}
+    .card{padding:28px}
+    .tracks{grid-template-columns:1fr 1fr}
+    .card .btn,.track .btn{width:auto;min-width:260px}
+    .final{display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;padding:34px 32px}
+    .final .btn{margin-top:0;width:auto}
+    .steps{grid-template-columns:repeat(3,1fr)}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><span class="logo">M</span><span class="bname">متجر MOZA</span><span class="year" dir="ltr">2026 / 2027</span></div>
+    <h1>خطط مذاكرة جاهزة على موبايلك</h1>
+    <p class="lead">خطة أولى ثانوي 20 يوم، وأربع خطط بكالوريا 40 يوم، وملخص. كلها بتفتح من موبايلك وبتشتغل من غير نت.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://moza-store.surge.sh/">اطلبي من المتجر</a>
+      <a class="btn btn-ghost" href="#bac">شوفي مسارات البكالوريا</a>
+    </div>
+    <p class="micro">الدفع على واتساب، والكود بيوصلك على نفس الرقم بعد التحويل.</p>
+  </div>
+</header>
+
+<section id="plan">
+  <div class="wrap">
+    <h2>خطة المذاكرة · 20 يوم</h2>
+    <p class="sub">أولى ثانوي · الترم الأول · مادتين كل يوم · ساعتين ونص للمادة</p>
+    <div class="card">
+      <div class="price"><span class="big">120</span><span class="unit">ج.م</span><span class="once">مرة واحدة</span></div>
+      <ul class="feat">
+        <li>20 يوم مقسّمين، ومادتين كل يوم بساعتين ونص للمادة.</li>
+        <li>الألماني والبرمجة (نظري وعملي) مع كل يوم.</li>
+        <li>الصفحة بتفتحلك مذاكرة النهاردة لوحدها، وفيها تايمر بفترات تركيز وراحة.</li>
+        <li>خريطة للـ20 يوم وتتبّع لتقدمك في كل مادة.</li>
+        <li>جرس تنبيه قبل المذاكرة بنص ساعة.</li>
+        <li>بتشتغل من غير نت، وتقدمك محفوظ على جهازك.</li>
+      </ul>
+      <a class="btn btn-primary" href="https://moza-store.surge.sh/">اطلبي الخطة من المتجر</a>
+      <a class="link" href="https://moza-hub.github.io/moza-free/">جرّبيها يومين ببلاش الأول</a>
+    </div>
+  </div>
+</section>
+
+<section id="bac">
+  <div class="wrap">
+    <h2>خطط البكالوريا · أربع مسارات</h2>
+    <p class="sub">تانية بكالوريا · كل مسار 40 يوم في بلوكين · مادتين كل يوم · ساعتين ونص للمادة</p>
+    <div class="offer">
+      <span class="tag">عرض الافتتاح</span>
+      <b>80 ج.م بدل 200</b>
+      <span>للمسار الواحد · لحد الأربع 16 ديسمبر 11:10 م بتوقيت القاهرة</span>
+    </div>
+    <div class="tracks">
+      <div class="track">
+        <h3>مسار الطب وعلوم الحياة</h3>
+        <p class="subj">الفيزياء + الرياضيات + عربي وتاريخ وإنجليزي</p>
+        <div class="meta"><span class="big">80</span><span class="unit">ج.م</span><span class="was">200 ج.م</span></div>
+        <a class="btn btn-primary" href="https://moza-store.surge.sh/">اطلبي المسار من المتجر</a>
+      </div>
+      <div class="track">
+        <h3>مسار الهندسة وعلوم الحاسب</h3>
+        <p class="subj">البرمجة والذكاء الاصطناعي + الكيمياء + عربي وتاريخ وإنجليزي</p>
+        <div class="meta"><span class="big">80</span><span class="unit">ج.م</span><span class="was">200 ج.م</span></div>
+        <a class="btn btn-primary" href="https://moza-store.surge.sh/">اطلبي المسار من المتجر</a>
+      </div>
+      <div class="track">
+        <h3>مسار إدارة الأعمال</h3>
+        <p class="subj">المحاسبة + إدارة الأعمال + عربي وتاريخ وإنجليزي</p>
+        <div class="meta"><span class="big">80</span><span class="unit">ج.م</span><span class="was">200 ج.م</span></div>
+        <a class="btn btn-primary" href="https://moza-store.surge.sh/">اطلبي المسار من المتجر</a>
+      </div>
+      <div class="track">
+        <h3>مسار الآداب والفنون</h3>
+        <p class="subj">علم النفس + اللغة الأجنبية الثانية + عربي وتاريخ وإنجليزي</p>
+        <div class="meta"><span class="big">80</span><span class="unit">ج.م</span><span class="was">200 ج.م</span></div>
+        <a class="btn btn-primary" href="https://moza-store.surge.sh/">اطلبي المسار من المتجر</a>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:14px">كل مسار لوحده بكوده ولينكه، وبتختاري مادة التخصص جوه الخطة.</p>
+  </div>
+</section>
+
+<section id="store">
+  <div class="wrap">
+    <h2>المتجر</h2>
+    <p class="sub">حاجات رقمية توصلك على واتساب، وتفتحها من موبايلك.</p>
+    <div class="rows">
+      <div class="row"><span>خطة المذاكرة · 20 يوم · أولى ثانوي</span><b>120 ج.م</b></div>
+      <div class="row"><span>ملخص العلاقات بين الجمل</span><b>25 ج.م</b></div>
+      <div class="row"><span>مسار بكالوريا · 40 يوم</span><b>80 ج.م</b></div>
+    </div>
+    <a class="btn btn-primary" style="margin-top:18px" href="https://moza-store.surge.sh/">افتحي المتجر واطلبي</a>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>إزاي بتشتغل</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><p><b>تختاري الحاجة</b><br>خطة أولى ثانوي، أو مسار من مسارات البكالوريا، أو الملخص.</p></div>
+      <div class="step"><span class="n">2</span><p><b>تبعتيلنا أوردرك</b><br>من صفحة المتجر على واتساب، ومعاه اسمك ورقمك.</p></div>
+      <div class="step"><span class="n">3</span><p><b>تحوّلي وتفتحي</b><br>رقم المحفظة بيجيلك على واتساب، وبعد التحويل بيوصلك كود الفتح.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <div>
+        <h2>ابدئي النهاردة</h2>
+        <p>عرض البكالوريا بـ80 ج.م بدل 200 لحد الأربع 16 ديسمبر 11:10 م.</p>
+      </div>
+      <a class="btn btn-primary" href="https://moza-store.surge.sh/">اطلبي من المتجر</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>MOZA · 2026 / 2027 · الأسعار دي من المتجر النهاردة 10 ديسمبر 2026.</span>
+    <a href="https://moza-store.surge.sh/">moza-store.surge.sh</a>
+  </div>
+</footer>
+
+</body>
+</html>
